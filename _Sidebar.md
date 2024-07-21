@@ -2,6 +2,7 @@
 
 - [General Overview](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki#general-overview)
 - [Scope](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki#scope)
+- [Application Overview](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki#application-overview)
 - [Objective](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki#objective)
 
 ## Setting up the remote server and installing prerequisites
