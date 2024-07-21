@@ -20,7 +20,7 @@
 
 - [Deployment with Systemd](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/Deployment-with-Systemd)
 
-(Subsections are dynamically loaded. Please refer to the wiki page for detailed content.)
+ 
 
 ## NGINX Reverse Proxy Setup and SSL Configuration
 
