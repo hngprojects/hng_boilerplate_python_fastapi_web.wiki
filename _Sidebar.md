@@ -1,11 +1,3 @@
-# Wiki Pages
-
-- [Home](#home)
-- [CI CD Pipeline Configuration for the Python Application](#ci-cd-pipeline-configuration-for-the-python-application)
-- [Deployment with Systemd](#deployment-with-systemd)
-- [NGINX Reverse Proxy Setup and SSL Configuration](#nginx-reverse-proxy-setup-and-ssl-configuration)
-- [Setting up the remote server and installing prerequisites](#setting-up-the-remote-server-and-installing-prerequisites)
-
 ## Home
 
 - [General Overview](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki#general-overview)
