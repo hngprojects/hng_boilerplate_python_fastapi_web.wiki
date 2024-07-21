@@ -1,3 +1,11 @@
+# Wiki Pages
+
+- [Home](#home)
+- [CI CD Pipeline Configuration for the Python Application](#ci-cd-pipeline-configuration-for-the-python-application)
+- [Deployment with Systemd](#deployment-with-systemd)
+- [NGINX Reverse Proxy Setup and SSL Configuration](#nginx-reverse-proxy-setup-and-ssl-configuration)
+- [Setting up the remote server and installing prerequisites](#setting-up-the-remote-server-and-installing-prerequisites)
+
 ## Home
 
 - [General Overview](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki#general-overview)
@@ -18,11 +26,21 @@
 
 ## Deployment with Systemd
 
-(Content not available in the provided HTML)
+- [Deployment with Systemd](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/Deployment-with-Systemd)
+
+(Subsections are dynamically loaded. Please refer to the wiki page for detailed content.)
 
 ## NGINX Reverse Proxy Setup and SSL Configuration
 
-(Content not available in the provided HTML)
+- [NGINX Configuration](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/NGINX-Reverse-Proxy-Setup-and-SSL-Configuration#nginx-configuration)
+  - [Upstream Services](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/NGINX-Reverse-Proxy-Setup-and-SSL-Configuration#upstream-services)
+  - [HTTP to HTTPS Redirection](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/NGINX-Reverse-Proxy-Setup-and-SSL-Configuration#http-to-https-redirection)
+    - [Production Environment HTTP Redirection](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/NGINX-Reverse-Proxy-Setup-and-SSL-Configuration#production-environment-http-redirection)
+  - [SSL Configuration with Let's Encrypt](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/NGINX-Reverse-Proxy-Setup-and-SSL-Configuration#ssl-configuration-with-lets-encrypt)
+  - [HTTPS Server Blocks](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/NGINX-Reverse-Proxy-Setup-and-SSL-Configuration#https-server-blocks)
+    - [Production Environment](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/NGINX-Reverse-Proxy-Setup-and-SSL-Configuration#production-environment)
+    - [HTTPS Configuration](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/NGINX-Reverse-Proxy-Setup-and-SSL-Configuration#https-configuration)
+    - [Proxy Configuration](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/NGINX-Reverse-Proxy-Setup-and-SSL-Configuration#proxy-configuration)
 
 ## Setting up the remote server and installing prerequisites
 
