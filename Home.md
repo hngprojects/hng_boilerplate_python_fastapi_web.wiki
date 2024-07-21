@@ -6,9 +6,6 @@ This documentation serves as a detailed guide for deploying our application usin
 # Application Overview
 Our FastAPI-based authentication system provides a robust and secure foundation for managing a SaaS application. Our platform includes features such as user authentication, organization management, payments, messaging, and various user-centric functionalities.
 
-# Technology Stack
-- Backend: FastAPI
-- Database: PostgreSQL
 
 # Scope
 This guide covers the following aspects: 
