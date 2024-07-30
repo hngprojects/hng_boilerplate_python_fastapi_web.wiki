@@ -70,4 +70,12 @@
     - [Teams](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/Server-Monitoring-And-Alerts#teams)
     - [Folder Permissions](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/Server-Monitoring-And-Alerts#folder-permissions)
     - [Dashboard Permissions](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/Server-Monitoring-And-Alerts#dashboard-permissions)
+- [Troubleshooting](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/Server-Troubleshooting-and-Resolution)
+  - [High CPU Usage](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/Troubleshooting-High-CPU-Usage)
+  - [Low Memory Space](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/Troubleshooting-Low-Memory-Space)
+  - [Low Disk Space](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/Troubleshooting-Low-Disk-Space)
+  - [Network Traffic Issues](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/Troubleshooting-Network-Traffic-Issues)
+  - [Network Errors](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/Troubleshooting-Network-Errors)
+  - [Disk I/O Issues](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/Troubleshooting-Disk-IO-Issues)
+ 
 
