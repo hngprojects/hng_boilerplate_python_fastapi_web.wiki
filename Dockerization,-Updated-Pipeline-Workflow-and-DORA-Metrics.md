@@ -412,3 +412,7 @@ If you have multiple environments (like Production, Staging, etc.), repeat the a
 
 Once you have set up all the panels, give your dashboard a meaningful name (e.g., "DORA Metrics Dashboard") and click Save.
 
+![](https://drive.google.com/file/d/1y7Sv6wQolRs5J4s3NdpkeDnCO7hl-gm6/view?usp=drive_link)
+
+
+
