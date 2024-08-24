@@ -39,6 +39,8 @@ Enter the dashboard ID for a PM2 dashboard (e.g., 14371)
 Select your Prometheus data source
 Click "Import"
 
+![Uptime Dashboard Preview](https://drive.google.com/file/d/1fPy8HdGbwN9NGFLiDBqcPDBEWTvsKjeM/view?usp=drive_link)
+
 ### Additional Setup
 For detailed instructions on setting up Prometheus and Grafana, please refer to:
 [Server Monitoring And Alerts · hngprojects/hng_boilerplate_python_fastapi_web Wiki (github.com)](https://github.com/hngprojects/hng_boilerplate_python_fastapi_web/wiki/Server-Monitoring-And-Alerts)
