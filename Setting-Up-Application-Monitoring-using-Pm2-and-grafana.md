@@ -39,7 +39,8 @@ Enter the dashboard ID for a PM2 dashboard (e.g., 14371)
 Select your Prometheus data source
 Click "Import"
 
-![Uptime Dashboard Preview](https://drive.google.com/file/d/1fPy8HdGbwN9NGFLiDBqcPDBEWTvsKjeM/view?usp=drive_link)
+<img width="1648" alt="Screenshot 2024-08-24 at 11 00 49 PM" src="https://github.com/user-attachments/assets/5b18ca6f-9020-4e76-afa1-8dd525e57d87">
+
 
 ### Additional Setup
 For detailed instructions on setting up Prometheus and Grafana, please refer to:
